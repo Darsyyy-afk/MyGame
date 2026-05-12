@@ -17,7 +17,7 @@ struct FrameAnim
 };
 
 //Движение космического корабля
-void playermove(RectangleShape& player, Vector2f& moveRec);
+void playermove(RectangleShape& player, Vector2f& moveRec, float windowWidth, float windowHeight);
 
 //Анимации
 void playeranim(Sprite& player, FrameAnim& FramePlAnim, int traffic);

@@ -9,11 +9,12 @@ public:
 	meteor();   // конструктор
 	~meteor();  // Деструктор
 
+	
 	void move(float& time);                   // перемещение объекта
 	void draw(RenderWindow& window);          // отрисовка объекта
 	void animathion();                         // анимация объекта
 	bool colllision(FloatRect object);         // столкновение с объектом
-	virtual void restart();                   // установка новых координат
+	virtual void restart(float windowWidth, float windowHeight);                  // установка новых координат
 	const FloatRect getMeteorBounds();        // положение в глобальных координатах
 	bool newborn;  // новый объект
 	bool active;
